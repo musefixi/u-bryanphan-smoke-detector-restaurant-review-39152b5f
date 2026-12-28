@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The only critic in the kitchen with a built-in alarm bell.
-const line = "1 star: he called it 'seared salmon,' I called it arson with garnish — ten minutes of stove smoke, zero windows opened, and somehow I'm the dramatic one for screaming.";
+// A five-alarm critic stuck above a one-star kitchen.
+const line = "1 star: he called it 'seared salmon,' I called it arson with garnish — ten minutes of smoke, zero windows opened, and I'm the dramatic one for screaming.";
 
+// Entry goes to the output directory when provided, and always to stdout.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (outDir) {
   mkdirSync(outDir, { recursive: true });
